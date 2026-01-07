@@ -1,0 +1,25 @@
+#navbar {
+    display: flex;
+    background-image: linear-gradient(to left, rgb(250, 148, 53), rgb(240, 240, 53), 0.9);
+    flex-direction: row;
+    gap: 30px;
+}
+
+body {
+    background-image: linear-gradient(to bottom, rgb(245, 64, 64), rgb(240, 240, 53));
+}
+
+#aboutusinfo {
+    border-radius: 10px;
+    border-color: brown;
+    border-width: 5px;
+    border-style: solid;
+}
+
+#form {
+    display: flex;
+    flex-direction: row;
+    flex-wrap: wrap;       
+    justify-content: space-around;
+    gap: 10px;            
+}

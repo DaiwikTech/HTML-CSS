@@ -2,6 +2,7 @@
 
 <head>
     <title> My Practice Web page </title>
+    <link rel="stylesheet" href="mainpage.css">
 </head>
 
 <body>
@@ -10,7 +11,7 @@
         <h2> Enjoy your stay Here</h2>
 
         <nav>
-            <ol start="1" type="A">
+            <ol start="1" type="A" id="navbar">
                 <li> <a href="#Home"> Home </a></li>
                 <li> <a href="#AboutUs"> About us </a></li>
                 <li> <a href="#ContactUs"> Contact us </a></li>
@@ -32,11 +33,11 @@
 
         <section id="AboutUs">
             <article>
-                <div border="2">
+                <fieldset , id="aboutusinfo">
                     <legend> About us </legend>
                     <h3> We are Open to give 3 and 4 sharing room for Students and working professionals </h3>
                     <h3> We include all the important facilities so please do visit us if you wish so. thank you</h3>
-                </div>
+                </fieldset>
             </article>
         </section>
 
@@ -47,57 +48,60 @@
             </article>
         </section>
 
-        <aside>
-            <h3>Nearby Metro stations</h3>
-            <ul>
-                <li>Bopal Station: 6km</li>
-                <li>kalupur: 15 KM</li>
-                <li>Grocery Store: 2 mins walk</li>
-            </ul>
-        </aside>
+        <div id = "form">
 
-        <table border="4" bordercolor="black">
-            <tr>
-                <th> Serial Number </th>
+            <aside style="order: 2">
+                <h3>Nearby Metro stations</h3>
+                <ul>
+                    <li>Bopal Station: 6km</li>
+                    <li>kalupur: 15 KM</li>
+                    <li>Grocery Store: 2 mins walk</li>
+                </ul>
+            </aside>
 
-                <th> Room Sharing </th>
+            <table border="4" bordercolor="black" styple = "order: 3">
+                <tr>
+                    <th> Serial Number </th>
 
-                <th> Prices </th>
-            </tr>
+                    <th> Room Sharing </th>
 
-            <tr>
-                <td> 1. </td>
-                <td> 3 Sharing </td>
-                <td> 20000 rs </td>
-            </tr>
+                    <th> Prices </th>
+                </tr>
 
-            <tr>
-                <td> 2. </td>
-                <td> 4 Sharing </td>
-                <td> 30000 rs </td>
-            </tr>
-        </table>
+                <tr>
+                    <td> 1. </td>
+                    <td> 3 Sharing </td>
+                    <td> 20000 rs </td>
+                </tr>
 
-        <br> <br>
+                <tr>
+                    <td> 2. </td>
+                    <td> 4 Sharing </td>
+                    <td> 30000 rs </td>
+                </tr>
+            </table>
 
-        <form action="thankyou.html" method="get">
-            <lable> Name: </lable>
-            <input type="text" id="name"> <br> <br>
+            
 
-
-            <label> Gender </label> <br>
-            <label> Male: </label>
-            <input type="radio" id="male"> <br> <br>
-            <label> Female: </label>
-            <input type="radio" id="female"> <br> <br>
-
-            <label> Budget: </label>
-            <input type="text" id="budget"> <br> <br>
-
-            <input type="submit" value="Submit">
-        </form>
+            <form action="thankyou.html" method="get" style = "order: 1">
+                <lable> Name: </lable>
+                <input type="text" id="name"> <br> <br>
 
 
+                <label> Gender </label> <br>
+                <label> Male: </label>
+                <input type="radio" id="male"> <br> <br>
+                <label> Female: </label>
+                <input type="radio" id="female"> <br> <br>
+
+                <label> Budget: </label>
+                <input type="text" id="budget"> <br> <br>
+
+                <input type="submit" value="Submit">
+            </form>
+
+
+        </div>
 
     </main>
 
