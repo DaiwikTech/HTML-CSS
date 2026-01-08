@@ -66,14 +66,11 @@ footer {
     background-color: rgba(165, 42, 42, 0.397);
 }
 
-/* 1. The Container: Handles Background & Spacing */
 #Amenities {
-    /* FIX: Use 'background-image' for gradients, not color */
     background-image: linear-gradient(to top, rgba(253, 51, 102, 0.315), rgba(83, 178, 255, 0.4));
-    padding: 40px 20px; /* Adds breathing room */
+    padding: 40px 20px; 
 }
 
-/* 2. The Header: Centers the text */
 #Amenities h2 {
     text-align: center;
     margin-bottom: 30px;
@@ -81,19 +78,14 @@ footer {
     color: #333;
 }
 
-/* 3. The Grid: This must be applied to the UL, not the Section */
 #Amenities ul {
     display: grid;
-    
-    /* This creates your 3 columns */
     grid-template-columns: 1fr 1fr 1fr; 
-    
-    gap: 20px;       /* Space between cards */
-    padding: 0;      /* Removes default list padding */
-    list-style: none; /* Removes bullet points */
+    gap: 20px;       
+    padding: 0;
+    list-style: none; 
 }
 
-/* Optional: Make cards look nice */
 .card {
     background: white;
     padding: 20px;
@@ -101,9 +93,13 @@ footer {
     border: 1px solid #ddd;
 }
 
+#figures {
+    display: flex;
+    flex-direction: row;
+    justify-content: space-evenly;
+}
 
-.card {
-    background-color: rgba(0, 255, 255, 0.658);
-    justify-items: center;
+#Home {
+    background-color: rgba(240, 158, 229, 0.432);
     border-radius: 10px;
 }
