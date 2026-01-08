@@ -24,3 +24,29 @@ body {
     gap: 10px;            
 }
 
+#Welcome {
+    border-radius: 10px;
+    align-content: center;
+    justify-items: center;
+    position: relative;
+    display: grid;
+    row-gap: 60px;
+    gap: 10px;
+    padding: 40px 20px;
+    background-image:linear-gradient(to bottom, rgba(51, 132, 253, 0.4), rgba(255, 252, 46, 0.4));
+}
+
+#Welcome h1 , #Welcome h2{
+    background-image:linear-gradient(to bottom, rgba(51, 132, 253, 0.4), rgba(192, 83, 255, 0.4));
+    border-radius: 10px;
+}
+
+
+#Welcome nav {
+    position: absolute;
+    bottom: 1%;
+    width: 100%;
+    display: flex;
+    justify-content: center;
+}
+
